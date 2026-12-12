@@ -1,0 +1,14 @@
+ skills = ["python", "Git", "FastAPI"]
+ skills.append("sql")          #add at end
+ skills.insert(0, "HTML")       #add at index 0
+ skills.remove("git")            #remove by value
+ print(skills)           #['HTML', 'Python', 'FastAPI', 'SQL']
+ print(skills[0], skills[-1])      #HTML SQL
+ print(skills[1:3])    #['Python', 'FastAPI']
+ print(len(skills))            # 4
+
+# Tuple = list that cannot change
+location = (24.86, 67.01)     # Karachi (lat, lon)
+lat, lon = location           # unpacking
+print(lat)                    # 24.86
+# location[0] = 10  ❌ TypeError

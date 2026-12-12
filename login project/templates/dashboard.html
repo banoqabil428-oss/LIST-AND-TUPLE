@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | MyApp</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='login.css') }}">
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <div class="login-card dashboard-card">
+
+            <h1>Welcome!</h1>
+
+            <p class="subtitle">
+                You have successfully logged in.
+            </p>
+
+            <div class="user-info">
+
+                <h2>Hello, {{ username }} 👋</h2>
+
+                <p>
+                    Welcome to your personal dashboard.
+                </p>
+
+            </div>
+
+            <div class="dashboard-options">
+
+                <div class="option-box">
+                    <h3>My Profile</h3>
+                    <p>Manage your account information.</p>
+                </div>
+
+                <div class="option-box">
+                    <h3>Account Status</h3>
+                    <p>Account is active.</p>
+                </div>
+
+            </div>
+
+            <a href="{{ url_for('logout') }}"
+               class="logout-btn">
+                Logout
+            </a>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

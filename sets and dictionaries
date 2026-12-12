@@ -1,0 +1,12 @@
+tags={"python", "api", "python", "web"}
+print(tags)     #{"python", "api", "web"}
+tags.add("automation")
+print("api in tags")    #True
+ client = {"name": "Hassan", "platform":"upwork", "budget":300}
+ print(client["name"])      #Hassan
+ client["budget"]=350         #update
+ client["country"]="UAE"     #add new key
+ print(client.get("email," "N/A"))  #N/A
+
+ for key, Value in client.items():
+    print(key,Value)
